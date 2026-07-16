@@ -1,0 +1,55 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.turbo/
+
+# Mastra generated files
+.mastra/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.pid
+
+# Model weights, optimizer states, and training checkpoints
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+checkpoint-*/
+customer-service-qlora/saves/
+
+# Third-party source checkout with its own Git history
+customer-service-qlora/LLaMA-Factory/
+
+# IDE and local agent settings
+.vscode/
+.idea/
+.agents/
+*.code-workspace
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
